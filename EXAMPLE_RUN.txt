@@ -1,0 +1,37 @@
+Generated: {
+  "customers": 80,
+  "products": 12,
+  "order_rows": 1201,
+  "injected_bad_rows": 3,
+  "injected_duplicates": 1
+}
+Pipeline: {
+  "run_id": 1,
+  "source_rows": 1201,
+  "accepted_rows": 1197,
+  "rejected_rows": 3,
+  "duplicate_rows": 1,
+  "fact_count": 1197,
+  "status": "success"
+}
+Quality checks: {
+  "no_orphan_customers": true,
+  "no_orphan_products": true,
+  "no_negative_revenue": true,
+  "no_cancelled_revenue": true,
+  "daily_mart_matches_facts": true,
+  "category_mart_matches_facts": true
+}
+Report: {
+  "orders_in_warehouse": 1197,
+  "total_revenue": "84,874.50",
+  "days": 50,
+  "categories": 4,
+  "last_run": {
+    "source_rows": 1201,
+    "accepted": 1197,
+    "rejected": 3,
+    "duplicates": 1,
+    "status": "success"
+  }
+}
